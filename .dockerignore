@@ -1,0 +1,39 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python cache
+__pycache__
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test data (will be mounted at runtime)
+data/
+*.csv
+
+# Documentation (not needed in container)
+*.md
+!README.md
+
+# Logs
+*.log
+
+# API keys (will be mounted at runtime)
+api-keys.json
